@@ -54,7 +54,7 @@ export default async function handler(req, res) {
     );
     const sharedData = await sharedRes.json();
     results.sharedWithMe = (sharedData.value || []).map(i => ({
-      id: i.id,
+      id: i.id, 
       name: i.name,
       isFolder: !!i.folder || !!i.remoteItem?.folder,
       driveId: i.remoteItem?.parentReference?.driveId,
